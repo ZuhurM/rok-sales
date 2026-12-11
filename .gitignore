@@ -1,0 +1,6 @@
+.DS_Store
+__pycache__/
+.playwright-mcp/
+data/*.csv
+.claude/settings.local.json
+reports/
